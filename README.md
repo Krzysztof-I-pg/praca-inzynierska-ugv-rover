@@ -45,7 +45,7 @@ w zmiennej `plik_mapy`, a bez niej najnowszy plik `mapa_terenu_*.mat`.
 
 | Plik | Opis |
 |---|---|
-| `mapa.png`, `test.png`, `labirynt.png`, `labirynt2.png` | mapy do planowania trasy (podrozdział 5.3) |
+| `mapa.png`, `test.png`, `labirynt2.png` | mapy do planowania trasy (podrozdział 5.3) |
 | `planowanie_trasy.m` | planowanie trasy algorytmem A* z wygładzaniem LoS; plik mapy i rozdzielczość ustawia się na początku skryptu; trasa trafia do przestrzeni roboczej (`pathForRobot`, `punkt_startowy`) |
 | `nawigacja_symulacja.slx` | jazda po trasie z `planowanie_trasy.m` (podrozdział 5.4) |
 | `wizualizacja.m` | po zatrzymaniu symulacji rysuje mapę, trasę zaplanowaną i przejechaną |
