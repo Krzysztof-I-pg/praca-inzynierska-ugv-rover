@@ -1,12 +1,12 @@
 clear;
 %% Wczytanie Mapy
-image = imread(['labirynt.png']);
+image = imread(['test.png']);
 grayimage = rgb2gray(image);
 % Jeśli ściany są czarne, a tło białe, używamy < (mniejsze niż)
 bw = grayimage < 200; 
 
 % Tworzymy mapę:
-map = binaryOccupancyMap(bw, 20);
+map = binaryOccupancyMap(bw, 100);
 
 % Opcjonalnie: Inflacja
 robotRadius = 0.2;
